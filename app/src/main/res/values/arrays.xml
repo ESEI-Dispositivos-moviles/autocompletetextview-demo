@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cities">
+        <item>@string/mdd</item>
+        <item>@string/svll</item>
+        <item>@string/vlc</item>
+        <item>@string/crñ</item>
+        <item>@string/zgz</item>
+    </string-array>
+</resources>

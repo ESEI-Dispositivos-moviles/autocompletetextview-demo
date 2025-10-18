@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AutoCompleteTextViewDemo</string>
+    <string name="select_a_city">Select a city</string>
+    <string translatable="false" name="mdd">Madrid</string>
+    <string translatable="false" name="svll">Sevilla</string>
+    <string translatable="false" name="vlc">València</string>
+    <string translatable="false" name="crñ">A Coruña</string>
+    <string translatable="false" name="zgz">Zaragoza</string>
+</resources>
