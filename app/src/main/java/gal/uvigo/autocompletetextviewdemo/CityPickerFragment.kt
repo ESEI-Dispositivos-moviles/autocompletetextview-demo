@@ -24,10 +24,11 @@ class CityPickerFragment : Fragment(R.layout.fragment_city_picker) {
             ArrayAdapter(requireContext(), android.R.layout.simple_dropdown_item_1line, cities)
         )
 
-        // Optional: show dropdown on focus
+        // TODO 05. Show the dropdown when the user clicks on the component
+        // TODO 05.01. Make sure it is not necessary to type any character to show the dropdown
         binding.autoCity.threshold = 0
 
-        // TODO 05. Show the dropdown when the user clicks on the component
+        // TODO 05.02. Show the dropdown when the component grabs the focus
         binding.autoCity.setOnFocusChangeListener { v, hasFocus ->
             if (hasFocus) (v as AutoCompleteTextView).showDropDown()
         }
