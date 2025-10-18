@@ -8,13 +8,6 @@
         android:layout_height="match_parent">
 
         <!-- TODO 01. Add the AutoCompleteTextView to our layout-->
-        <!-- If you want to prevent the user from typing inside use inputType="none" -->
-        <AutoCompleteTextView
-            android:id="@+id/autoCity"
-            android:hint="@string/select_a_city"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:inputType="none" />
 
         <TextView
             android:id="@+id/textChosen"
